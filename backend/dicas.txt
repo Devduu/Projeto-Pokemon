@@ -1,0 +1,11 @@
+1- criar o projeto backend
+
+npm init -y
+
+2- instalar as dependências
+
+npm i express cors axios nodemon
+
+
+//regex
+https://regexr.com/
