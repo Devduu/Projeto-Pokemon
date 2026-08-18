@@ -43,6 +43,9 @@ app.get("/api/pokemon/:nameOrId",async(req,res)=>{
         res.json(cardData);
 
     }catch(error){
+        if(error.response && error.response.status === 404){
+            return res.status(404).json({message:"pokemon não encontrado"});
+        }
         return res.status(500).json({message:"erro ao conectar ao servidor"});
     }
 

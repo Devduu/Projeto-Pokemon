@@ -61,7 +61,7 @@ function App() {
             value={search}
             onChange={(e) => setSearch(e.target.value.toLowerCase())}
             placeholder="Nome ou ID do Pokémon (ex: charizard)"
-            className="flex p-3 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500"
+            className="flex-1 p-3 border border-gray-300 rounded-lg shadow-sm focus:ring-blue-500 focus:border-blue-500"
           />
           <button
             type="submit"

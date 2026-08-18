@@ -3,9 +3,9 @@ const PokemonCard = ({pokemon,error}) => {
 
     if(error){
         return(
-            <div>
-                <h2>Erro</h2>
-                <p>{error}</p>
+            <div className="max-w-sm mx-auto mt-10 p-6 bg-red-50 rounded-xl shadow-lg border-4 border-red-300 text-center">
+                <h2 className="text-2xl font-extrabold text-red-700 mb-2">Erro</h2>
+                <p className="text-red-800">{error}</p>
             </div>
         )
     }
@@ -37,7 +37,7 @@ const PokemonCard = ({pokemon,error}) => {
                 {pokemon.type.map(type => (
                     <span
                         key={type}
-                        className={`capitalize px-3 py-1 text-sm font-semibold rounded-full text-gray-800 shadow-md  'bg-gray-200'}`}>                  
+                        className="capitalize px-3 py-1 text-sm font-semibold rounded-full text-gray-800 shadow-md bg-gray-200">                  
                         {type}
                     </span>
                 ))}
